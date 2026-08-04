@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kiem tra chan le</title>
+</head>
+<body>
+    <h2>Chon mau nen</h2>
+    <button onclick="changeBackgroundColor('red')">Màu đỏ</button>
+    <button onclick="changeBackgroundColor('green')">Màu xanh lá</button>
+    <button onclick="changeBackgroundColor('blue')">Màu xanh dương</button>
+    <button onclick="changeBackgroundColor('yellow')">Màu vàng</button>
+    <button onclick="changeBackgroundColor('white')">Màu trắng</button>
+    <br>
+    <button onclick="changeBackgroundColor('purple')">Màu tím</button>
+    <button onclick="changeBackgroundColor('orange')">Màu cam</button>
+    <button onclick="changeBackgroundColor('lightblue')">Màu xanh nhạt</button>
+    <p id="result"></p>
+    <script>
+        function changeBackgroundColor(color) {
+            document.body.style.backgroundColor = color;
+        }
+    </script>
+</body>
+</html>

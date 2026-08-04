@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kiem tra chan le</title>
+</head>
+<body>
+    <h2>Kiem tra mat khau</h2>
+    <input type="password" id="password" placeholder="Nhap mat khau">
+    <button onclick="checkPassword()">Kiem tra</button>
+    <p id="result"></p>
+    <script>
+        function checkPassword() {
+            let password = document.getElementById("password").value;
+            if (password.length >= 8) {
+                document.getElementById("result").innerHTML = "Mat khau hop le";
+            } else {
+                document.getElementById("result").innerHTML = "Mat khau khong hop le";
+            }
+        }
+    </script>
+</body>
+</html>
